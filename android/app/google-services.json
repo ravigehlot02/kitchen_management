@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "73407168977",
+    "project_id": "beans-and-greens-2b092",
+    "storage_bucket": "beans-and-greens-2b092.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73407168977:android:123d36fc0c7421437460f0",
+        "android_client_info": {
+          "package_name": "com.beansandgreans.beans_and_greens"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "73407168977-q3ub42h1bgjnaq4ludhtfdr7jm05nr33.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbshrghDqN9jFhe3xceRbt_pDmJJKWoG0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "73407168977-q3ub42h1bgjnaq4ludhtfdr7jm05nr33.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "73407168977-6c5g7710qpenr9bm0p5ljovvtvr8t8bv.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.beansandgreans.beansAndGreens"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
