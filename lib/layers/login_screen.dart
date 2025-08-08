@@ -122,7 +122,8 @@ class _LoginBGState extends State<LoginBG> {
               height: 50,
               width: 250,
               decoration: BoxDecoration(
-                  color: Colors.blue, borderRadius: BorderRadius.circular(20)),
+                  color: Colors.green.shade900,
+                  borderRadius: BorderRadius.circular(20)),
               child: TextButton(
                 onPressed: () async {
                   setState(() {
